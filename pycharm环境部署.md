@@ -1,1 +1,1 @@
-Welcome to the document wiki!
+# 在Mac中部署pycharm环境
